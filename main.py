@@ -1,7 +1,7 @@
 """Write the entry line to /output/entry.txt.
 
 One fixed line, under the 140-character cap.
-MAKEFUN_OUTPUT_DIR stands in for /output outside the grader.
+MAKEFUN_OUTPUT_DIR stands in for /output outside the checker.
 """
 
 import os
